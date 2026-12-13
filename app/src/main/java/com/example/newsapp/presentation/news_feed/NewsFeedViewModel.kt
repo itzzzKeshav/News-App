@@ -21,7 +21,7 @@ class NewsFeedViewModel @Inject constructor(
     private val toggleBookmarkUseCase: ToggleBookmarkUseCase
 ) : ViewModel() {
 
-    private val _state = MutableStateFlow(NewsFeedState())
+    private val  _state = MutableStateFlow(NewsFeedState())
     val state = _state.asStateFlow()
 
     init {
